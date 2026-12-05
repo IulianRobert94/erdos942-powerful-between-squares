@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.lake/
+code/bohr
+code/hcount
+code/hdump
+code/rcount
+code/shiu

@@ -1,0 +1,26 @@
+# B=10000000  tail mass T=3.845e-04  mean=1.1732543130 (zeta(3/2)/zeta(3)-1 = 1.1732544...)
+k= 0 delta_k=2.759655e-01  delta_{>=k}=1.000000e+00  1/delta_{>=k}=1.0000e+00  log(delta_{>=k})/(k log k)=0.0000
+k= 1 delta_k=3.955652e-01  delta_{>=k}=7.240345e-01  1/delta_{>=k}=1.3811e+00  log(delta_{>=k})/(k log k)=0.0000
+k= 2 delta_k=2.312992e-01  delta_{>=k}=3.284693e-01  1/delta_{>=k}=3.0444e+00  log(delta_{>=k})/(k log k)=-0.8031
+k= 3 delta_k=7.707427e-02  delta_{>=k}=9.717011e-02  1/delta_{>=k}=1.0291e+01  log(delta_{>=k})/(k log k)=-0.7073
+k= 4 delta_k=1.701518e-02  delta_{>=k}=2.009583e-02  1/delta_{>=k}=4.9762e+01  log(delta_{>=k})/(k log k)=-0.7046
+k= 5 delta_k=2.714540e-03  delta_{>=k}=3.080655e-03  1/delta_{>=k}=3.2461e+02  log(delta_{>=k})/(k log k)=-0.7186
+k= 6 delta_k=3.312082e-04  delta_{>=k}=3.661152e-04  1/delta_{>=k}=2.7314e+03  log(delta_{>=k})/(k log k)=-0.7360
+k= 7 delta_k=3.216478e-05  delta_{>=k}=3.490701e-05  1/delta_{>=k}=2.8648e+04  log(delta_{>=k})/(k log k)=-0.7534
+k= 8 delta_k=2.560940e-06  delta_{>=k}=2.742237e-06  1/delta_{>=k}=3.6467e+05  log(delta_{>=k})/(k log k)=-0.7698
+k= 9 delta_k=1.710355e-07  delta_{>=k}=1.812972e-07  1/delta_{>=k}=5.5158e+06  log(delta_{>=k})/(k log k)=-0.7850
+k=10 delta_k=9.757389e-09  delta_{>=k}=1.026175e-08  1/delta_{>=k}=9.7449e+07  log(delta_{>=k})/(k log k)=-0.7989
+k=11 delta_k=4.825762e-10  delta_{>=k}=5.043576e-10  1/delta_{>=k}=1.9827e+09  log(delta_{>=k})/(k log k)=-0.8116
+k=12 delta_k=2.094652e-11  delta_{>=k}=2.178141e-11  1/delta_{>=k}=4.5911e+10  log(delta_{>=k})/(k log k)=-0.8233
+k=13 delta_k=8.062368e-13  delta_{>=k}=8.348857e-13  1/delta_{>=k}=1.1978e+12  log(delta_{>=k})/(k log k)=-0.8341
+k=14 delta_k=2.776219e-14  delta_{>=k}=2.864889e-14  1/delta_{>=k}=3.4905e+13  log(delta_{>=k})/(k log k)=-0.8440
+k=15 delta_k=8.617846e-16  delta_{>=k}=8.867005e-16  1/delta_{>=k}=1.1278e+15  log(delta_{>=k})/(k log k)=-0.8532
+k=16 delta_k=2.427662e-17  delta_{>=k}=2.491594e-17  1/delta_{>=k}=4.0135e+16  log(delta_{>=k})/(k log k)=-0.8618
+k=17 delta_k=6.242609e-19  delta_{>=k}=6.393174e-19  1/delta_{>=k}=1.5642e+18  log(delta_{>=k})/(k log k)=-0.8698
+k=18 delta_k=1.472950e-20  delta_{>=k}=1.505646e-20  1/delta_{>=k}=6.6417e+19  log(delta_{>=k})/(k log k)=-0.8773
+k=19 delta_k=3.203816e-22  delta_{>=k}=3.269552e-22  1/delta_{>=k}=3.0585e+21  log(delta_{>=k})/(k log k)=-0.8843
+k=20 delta_k=6.450795e-24  delta_{>=k}=6.573621e-24  1/delta_{>=k}=1.5212e+23  log(delta_{>=k})/(k log k)=-0.8909
+k=21 delta_k=1.206863e-25  delta_{>=k}=1.228264e-25  1/delta_{>=k}=8.1416e+24  log(delta_{>=k})/(k log k)=-0.8971
+k=22 delta_k=2.105156e-27  delta_{>=k}=2.140032e-27  1/delta_{>=k}=4.6728e+26  log(delta_{>=k})/(k log k)=-0.9030
+k=23 delta_k=3.434334e-29  delta_{>=k}=3.487650e-29  1/delta_{>=k}=2.8673e+28  log(delta_{>=k})/(k log k)=-0.9086
+k=24 delta_k=5.254958e-31  delta_{>=k}=5.331610e-31  1/delta_{>=k}=1.8756e+30  log(delta_{>=k})/(k log k)=-0.9139
